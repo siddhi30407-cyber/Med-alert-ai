@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MedAlert AI - Medicine Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div>
+      <h1>💊 MedAlert AI</h1>
+      <p>Smart Medicine Management System</p>
+    </div>
+    <select id="language" aria-label="Choose language">
+      <option value="en">English</option>
+      <option value="hi">हिन्दी</option>
+      <option value="hinglish">Hinglish</option>
+    </select>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <h2 id="welcomeTitle">Your Health, Your Reminder</h2>
+      <p>Manage your medicines and keep track of your daily schedule.</p>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card">
+        <h3 id="totalCount4">4</h3>
+        <p>Total Medicines </p>
+      </div>
+      <div class="stat-card">
+        <h3 id="takenCount2">0</h3>
+        <p>Taken Today</p>
+      </div>
+      <div class="stat-card">
+        <h3 id="pendingCount">0</h3>
+        <p>Pending Today</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2 id="formTitle">1.  ➕calcium tablet,
+       2. paracetamol,
+     3.     ac lock 500Medicine</h2>
+
+      <form id="medicineForm">
+        <div class="form-grid">
+
+          <div class="field">
+            <label for="medicineName">Medicine Name *</label>
+            <input id="medicineName" type="text"
+              placeholder="Example: Calcium Tablet" required>
+          </div>
+
+          <div class="field">
+            <label for="dosage">Dosage *</label>
+            <input id="dosage" type="200"
+              placeholder=" 1 tablet" required>
+          </div>
+
+          <div class="field">
+            <label for="medicineTime"><Time></Time> *</label>
+            <input id="8:00" type="time" required>
+          </div>
+
+          <div class="field">
+            <label for="frequency">Frequency</label>
+            <select id="frequency">
+              <option value="Daily">Daily</option>
+              <option value="Twice daily">Twice daily</option>
+              <option value="Three times daily">Three times daily</option>
+              <option value="Weekly">Weekly</option>
+              <option value="As prescribed">As prescribed</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="notes">Notes (Optional)</label>
+            <input id="notes" type="text"
+              placeholder=": Take after food">
+          </div>
+
+        </div>
+
+        <button type="submit" class="primary-btn" id="addButton">
+          ac lock id 500
+        
+        </button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="list-heading">
+        <h2>📋 My Medicine Schedule</h2>
+        <input type="search" id="searchInput"
+          placeholder="Search medicine...">
+      </div>
+
+      <div id="medicineList" class="medicine-list">
+        <p class="empty">1.paracetamol
+        ,
+            2.ac lock id 500,
+   3. calcium tablet
+
+        </p>
+      </div>
+    </section>
+
+    <p class="disclaimer">
+      Disclaimer: This app is a medicine organizer, it will always remind you at the fixed time to take your medicine.
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Myntra Fashion Store</title>
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1 style="color: #ff3f6c;">MYNTRA</h1>
+
+        <nav>
+            <a href="#">MEN</a> |
+            <a href="#">WOMEN</a> |
+            <a href="#">KIDS</a> |
+            <a href="#">HOME & LIVING</a> |
+            <a href="#">BEAUTY</a>
+        </nav>
+
+        <br>
+
+        <input type="text"
+               placeholder="Search for products, brands and more">
+
+        <button>Search</button>
+
+        <p>Profile | Wishlist | Bag</p>
+    </header>
+
+    <hr>
+
+    <!-- Fashion Banner -->
+    <section>
+        <h2>BIG FASHION FESTIVAL</h2>
+        <h3>UP TO 70% OFF</h3>
+        <p>Discover the latest fashion trends!</p>
+    </section>
+
+    <hr>
+
+    <!-- Men's Collection -->
+    <section>
+        <h2>MEN'S COLLECTION</h2>
+
+        <div>
+            <img src="https://placehold.co/200x240?text=Men+Shirt"
+                 alt="Men Shirt" width="180">
+
+            <h3>Casual Shirt</h3>
+            <p>₹799</p>
+            <p>40% OFF</p>
+            <button>Add to Bag</button>
+        </div>
+
+        <br>
+
+        <div>
+            <img src="https://placehold.co/200x240?text=Men+Jeans"
+                 alt="Men Jeans" width="180">
+
+            <h3>Men's Jeans</h3>
+            <p>₹1,199</p>
+            <p>30% OFF</p>
+            <button>Add to Bag</button>
+        </div>
+
+    </section>
+
+    <hr>
+
+    <!-- Women's Collection -->
+    <section>
+        <h2>WOMEN'S COLLECTION</h2>
+
+        <div>
+            <img src="https://placehold.co/200x240?text=Women+Dress"
+                 alt="Women's Dress" width="180">
+
+            <h3>Beautiful Dress</h3>
+            <p>₹999</p>
+            <p>50% OFF</p>
+            <button>Add to Bag</button>
+        </div>
+
+        <br>
+
+        <div>
+            <img src="https://placehold.co/200x240?text=Women+Kurti"
+                 alt="Women's Kurti" width="180">
+
+            <h3>Designer Kurti</h3>
+            <p>₹699</p>
+            <p>40% OFF</p>
+            <button>Add to Bag</button>
+        </div>
+
+    </section>
+
+    <hr>
+
+    <!-- Kids Collection -->
+    <section>
+        <h2>KIDS COLLECTION</h2>
+
+        <img src="https://placehold.co/200x240?text=Kids+Fashion"
+             alt="Kids Fashion" width="180">
+
+        <h3>Kids Fashion Wear</h3>
+        <p>₹499</p>
+        <button>Add to Bag</button>
+
+    </section>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <h3>MYNTRA FASHION STORE</h3>
+
+        <p>About Us | Contact Us | Help</p>
+
+        <p>© 2026 Fashion Store Practice Project</p>
+    </footer>
+
+</body>
+</html>
